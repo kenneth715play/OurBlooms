@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Outfit:wght@100..900&display=swap');
+/* ------------------
+   GLOBAL
+------------------- */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background:#f5f5f3;
+    color:#222;
+}
+/* ------------------
+   TYPOGRAPHY
+------------------- */
+.Heading1{
+    font-family:"Outfit",sans-serif;
+    font-weight:700;
+    font-size:50px;
+    letter-spacing:-2%;
+    line-height:140%;
+}
+.Heading2{
+    font-family:"Outfit",sans-serif;
+    font-weight:700;
+    font-size:40px;
+    letter-spacing:-2.5%;
+    line-height:110%;
+    max-width:700px;
+    text-align:center;
+}
+.Heading3{
+    font-family:"Outfit",sans-serif;
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:2%;
+    line-height:140%;
+}
+.Heading4{
+    font-family:"Outfit",sans-serif;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:-2.5%;
+    line-height:140%;
+}
+.paragraph1{
+    font-family:"Outfit",sans-serif;
+    font-weight:400;
+    font-size:16px;
+    letter-spacing:-2.5%;
+    line-height:140%;
+}
+.paragraph2{
+    font-family:"Outfit",sans-serif;
+    font-weight:500;
+    font-size:24px;
+    letter-spacing:-1%;
+    line-height:140%;
+}
+.caption1{
+    font-family:"Outfit",sans-serif;
+    font-weight:700;
+    font-size:14px;
+    letter-spacing:2%;
+    line-height:140%;
+}
+.caption2{
+    font-family:"Outfit",sans-serif;
+    font-weight:700;
+    font-size:18px;
+    line-height:140%;
+}
+.display{
+    font-family:"Caprasimo",serif;
+    font-weight:400;
+    font-size:30px;
+    line-height:92%;
+}
+/* ------------------
+   NAVIGATION
+------------------- */
+nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:24px 120px;
+}
+nav ul{
+    display:flex;
+    gap:40px;
+}
+ul li{
+    list-style:none;
+    cursor:pointer;
+}
+/* ------------------
+   IMAGES
+------------------- */
+picture{
+    display:block;
+}
+picture img{
+    width:100%;
+    display:block;
+}
+/* ------------------
+   ABOUT SECTION
+------------------- */
+.who_we_are{
+    padding:120px 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:40px;
+}
+.content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap:20px;
+}
+button{
+    background:#FFC800;
+    color:black;
+    border:none;
+    padding:12px 20px;
+    border-radius:4px;
+    font-weight:700;
+    cursor:pointer;
+}
+/* ------------------
+   DESKTOP
+------------------- */
+@media screen and (min-width:1200px){
+    .Heading1{
+        font-size:50px;
+    }
+    .Heading2{
+        font-size:40px;
+    }
+    .Heading3{
+        font-size:14px;
+    }
+    .Heading4{
+        font-size:15px;
+    }
+    .paragraph1{
+        font-size:17px;
+    }
+    .caption1{
+        font-size:14px;
+    }
+    .caption2{
+        font-size:18px;
+    }
+    .display{
+        font-size:30px;
+    }
+}
+/* ------------------
+   TABLET
+------------------- */
+@media screen and (min-width:800px) and (max-width:1199px){
+    nav{
+        padding:24px 60px;
+    }
+    .Heading1{
+        font-size:45px;
+    }
+    .Heading2{
+        font-size:36px;
+    }
+    .Heading3{
+        font-size:14px;
+    }
+    .Heading4{
+        font-size:14px;
+    }
+    .paragraph1{
+        font-size:16px;
+    }
+    .paragraph2{
+        font-size:22px;
+    }
+    .caption1{
+        font-size:14px;
+    }
+    .caption2{
+        font-size:18px;
+    }
+    .display{
+        font-size:28px;
+    }
+}
+/* ------------------
+   MOBILE
+------------------- */
+@media screen and (max-width:799px){
+    nav{
+        padding:20px;
+        flex-direction:column;
+        gap:20px;
+    }
+    nav ul{
+        gap:20px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .Heading1{
+        font-size:36px;
+    }
+    .Heading2{
+        font-size:24px;
+        max-width:320px;
+    }
+    .Heading3{
+        font-size:12px;
+    }
+    .Heading4{
+        font-size:13px;
+    }
+    .paragraph1{
+        font-size:16px;
+    }
+    .paragraph2{
+        font-size:18px;
+    }
+    .caption1{
+        font-size:12px;
+    }
+    .caption2{
+        font-size:16px;
+    }
+    .display{
+        font-size:24px;
+    }
+    .who_we_are{
+        padding:80px 20px;
+    }
+}
